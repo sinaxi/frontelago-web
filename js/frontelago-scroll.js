@@ -1613,7 +1613,7 @@ document.addEventListener("DOMContentLoaded", function () {
       let activeTab = "rooms";
 
       const headings = {
-        rooms: "Rooms",
+        rooms: "Camere",
         amenities: "Amenities",
         sustainability: "Sustainability",
       };

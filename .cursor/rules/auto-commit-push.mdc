@@ -1,14 +1,17 @@
 ---
-description: Always commit and publish (push) after every update
+description: Commit locally after every update; push only when the user writes pubblica
 alwaysApply: true
 ---
 
-# Auto commit and publish
+# Auto commit locale
 
 After every modification to the project (code, assets, config, or content), always:
 
 1. Stage the relevant changed files
 2. Create a git commit with a concise message focused on the why
-3. Publish by pushing to `origin` on the current branch
 
-Do this without waiting for the user to ask — every update must end with commit + push. Follow the existing git safety protocol (no force push to main/master, no config changes, no secrets, use HEREDOC for commit messages).
+Do this without waiting for the user to ask. Every update must end with a local commit.
+
+Push to `origin` only when the user writes **pubblica**. Do not push otherwise.
+
+Follow the existing git safety protocol (no force push to main/master, no config changes, no secrets, use HEREDOC for commit messages).

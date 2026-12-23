@@ -1,0 +1,106 @@
+.cookie-banner {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  z-index: 10090;
+  display: none;
+  max-width: 42rem;
+  margin-inline: auto;
+  padding: 1.15rem 1.2rem 1.2rem;
+  border: 1px solid color-mix(in srgb, #1a1815 14%, transparent);
+  border-radius: 1.25rem;
+  background: #f5efe0;
+  color: #1a1815;
+  box-shadow: 0 16px 40px color-mix(in srgb, #1a1815 18%, transparent);
+  font-family: Montserrat, system-ui, sans-serif;
+}
+
+.cookie-banner.is-visible {
+  display: block;
+}
+
+body:has(.cookie-banner.is-visible) {
+  padding-bottom: 16rem;
+}
+
+body:has(.float-dock) .cookie-banner {
+  bottom: calc(6.6rem + env(safe-area-inset-bottom, 0px));
+}
+
+.cookie-banner__title {
+  margin: 0 0 0.45rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.cookie-banner__text {
+  margin: 0 0 1rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.cookie-banner__text a {
+  color: inherit;
+}
+
+.cookie-banner__actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.7rem;
+}
+
+.cookie-banner__btn {
+  appearance: none;
+  min-height: 2.85rem;
+  border-radius: 999px;
+  border: 1.5px solid #1a1815;
+  background: #1a1815;
+  color: #f5efe0;
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+}
+
+.cookie-banner__btn:focus-visible {
+  outline: 2px solid #c9971c;
+  outline-offset: 3px;
+}
+
+.cookie-banner__btn:active {
+  transform: scale(0.98);
+}
+
+.footer_prefs,
+.legal-footer button {
+  appearance: none;
+  border: 0;
+  padding: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+}
+
+.footer_prefs:hover,
+.footer_prefs:focus-visible,
+.legal-footer button:hover,
+.legal-footer button:focus-visible {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .cookie-banner__actions {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cookie-banner__btn:active {
+    transform: none;
+  }
+}

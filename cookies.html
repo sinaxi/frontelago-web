@@ -10,6 +10,7 @@
   <link rel="apple-touch-icon" href="assets/favicon-180.png?v=2" sizes="180x180"/>
   <link rel="stylesheet" href="css/vendor/google-fonts.css"/>
   <link rel="stylesheet" href="css/legal.css"/>
+  <link rel="stylesheet" href="css/cookie-consent.css"/>
 </head>
 <body>
   <a class="legal-skip" href="#contenuto">Vai al contenuto</a>
@@ -23,47 +24,51 @@
 
   <main class="legal-main" id="contenuto">
     <h1>Cookie</h1>
-    <p class="legal-lead">Questa pagina descrive solo cookie e strumenti che il sito usa oggi. I dati mancanti sono segnati con <span class="todo">[DA COMPLETARE]</span>.</p>
+    <p class="legal-lead">Questa pagina descrive cookie e strumenti del sito. I dati mancanti restano <span class="todo">[DA COMPLETARE]</span>. Durata dei cookie e base giuridica di Analytics sono proposte e segnate <span class="todo">[DA VERIFICARE]</span>.</p>
     <p class="legal-updated">Ultimo aggiornamento: 23 dicembre 2026</p>
 
     <h2>Titolare</h2>
     <p>Titolare: <span class="todo">[DA COMPLETARE]</span></p>
     <p>Email per richieste su cookie e privacy: <span class="todo">[DA COMPLETARE]</span></p>
+    <p>CIN dell’alloggio: IT017143C28YHITI76</p>
+    <p>CIR dell’alloggio: 017143-LNI-00022</p>
     <p>Il trattamento dei dati personali collegato a questi strumenti è descritto nella pagina <a href="/privacy">Privacy</a>.</p>
 
     <h2>Cosa fa il sito</h2>
-    <p>Il sito è una vetrina dell’alloggio, con un modulo contatti. Non ha login, carrello o area personale. Non mostra un banner per accettare o rifiutare i cookie.</p>
+    <p>Il sito è una vetrina dell’alloggio, con un modulo contatti. Non ha login, carrello o area personale. Alla prima visita mostra un banner con Accetta e Rifiuta. Google Analytics parte solo se scegli Accetta. Da Preferenze cookie nel footer puoi cambiare idea.</p>
 
     <h2>Cookie e memoria del browser</h2>
     <p>Durante la visita possono essere usati:</p>
     <ul>
       <li>Cookie e dati tecnici del browser necessari a caricare le pagine, i fogli di stile, i caratteri locali e gli script del sito.</li>
+      <li>Memoria locale del browser per la scelta sul banner, con la chiave <code>frontelago_cookie_consent</code>.</li>
       <li>Memoria locale del browser usata dallo script <code>theme-collector.js</code>, residuo del tema originale, con le chiavi <code>colorThemes_data</code> e <code>colorThemes_publishDate</code>. Non serve a identificarti per il marketing.</li>
-      <li>Cookie di Google Analytics 4, identificativo G-F4CVY4TERN. Nella visita possono comparire cookie come <code>_ga</code> e <code>_ga_F4CVY4TERN</code>. Servono a distinguere le visite e a produrre statistiche aggregate.</li>
+      <li>Cookie di Google Analytics 4, identificativo G-F4CVY4TERN, solo dopo il consenso. Possono comparire cookie come <code>_ga</code> e <code>_ga_F4CVY4TERN</code>. Servono a distinguere le visite e a produrre statistiche aggregate.</li>
     </ul>
-    <p>Durata precisa dei cookie di Analytics: <span class="todo">[DA COMPLETARE]</span></p>
-    <p>Base giuridica per Analytics: <span class="todo">[DA COMPLETARE]</span></p>
+    <p>Durata proposta dei cookie di Analytics: fino a 24 mesi. <span class="todo">[DA VERIFICARE]</span></p>
+    <p>Base giuridica proposta per Analytics: consenso dell’interessato (art. 6.1.a GDPR), espresso con Accetta. <span class="todo">[DA VERIFICARE]</span></p>
 
     <h2>Servizi esterni collegati ai cookie</h2>
     <ul>
-      <li>Google Analytics / Google Tag Manager, caricati all’apertura della home.</li>
+      <li>Google Analytics / Google Tag Manager, caricati solo dopo Accetta.</li>
       <li>WhatsApp, solo se apri il collegamento. WhatsApp può impostare propri cookie sul suo sito.</li>
       <li>Google Business Profile, solo se apri il collegamento alla scheda Google.</li>
       <li>Resend interviene solo quando invii il modulo: riceve i dati della richiesta per recapitare l’email. Non imposta cookie di navigazione sul sito durante la semplice visita.</li>
     </ul>
-    <p>I caratteri tipografici sono file locali. Il sito non incorpora mappe o video di terze parti.</p>
+    <p>I caratteri tipografici sono file locali. Il sito non incorpora mappe o video di terze parti. Prima del consenso il sito non invia richieste a Google Analytics.</p>
 
     <h2>Come gestire i cookie</h2>
-    <p>Puoi cancellare o bloccare i cookie dalle impostazioni del browser. Se blocchi i cookie di Analytics, il sito resta consultabile e il modulo continua a funzionare.</p>
-    <p>Strumenti di consenso cookie: <span class="todo">[DA COMPLETARE]</span></p>
+    <p>Puoi accettare o rifiutare Analytics dal banner. Puoi riaprirlo da Preferenze cookie nel footer. Puoi anche cancellare o bloccare i cookie dalle impostazioni del browser. Se rifiuti Analytics, il sito resta consultabile e il modulo continua a funzionare.</p>
 
-    <p class="legal-note">Questa informativa descrive il funzionamento attuale del sito. I campi <span class="todo">[DA COMPLETARE]</span> vanno compilati prima della pubblicazione definitiva.</p>
+    <p class="legal-note">Questa informativa descrive il funzionamento attuale del sito. I campi <span class="todo">[DA COMPLETARE]</span> e <span class="todo">[DA VERIFICARE]</span> vanno chiusi prima della pubblicazione definitiva.</p>
   </main>
 
   <footer class="legal-footer">
     <a href="/">Home</a>
     <a href="/privacy">Privacy</a>
     <a href="/cookies" aria-current="page">Cookie</a>
+    <button type="button" data-cookie-preferences>Preferenze cookie</button>
   </footer>
+  <script src="js/cookie-consent.js"></script>
 </body>
 </html>

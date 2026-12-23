@@ -10,6 +10,7 @@
   <link rel="apple-touch-icon" href="assets/favicon-180.png?v=2" sizes="180x180"/>
   <link rel="stylesheet" href="css/vendor/google-fonts.css"/>
   <link rel="stylesheet" href="css/legal.css"/>
+  <link rel="stylesheet" href="css/cookie-consent.css"/>
 </head>
 <body>
   <a class="legal-skip" href="#contenuto">Vai al contenuto</a>
@@ -23,7 +24,7 @@
 
   <main class="legal-main" id="contenuto">
     <h1>Privacy</h1>
-    <p class="legal-lead">Questa pagina descrive solo i trattamenti che il sito fa oggi. I dati del titolare mancanti sono segnati con <span class="todo">[DA COMPLETARE]</span>.</p>
+    <p class="legal-lead">Questa pagina descrive i trattamenti del sito. I dati mancanti restano <span class="todo">[DA COMPLETARE]</span>. Le proposte su base giuridica, conservazione e trasferimenti sono segnate <span class="todo">[DA VERIFICARE]</span>.</p>
     <p class="legal-updated">Ultimo aggiornamento: 23 dicembre 2026</p>
 
     <h2>Titolare del trattamento</h2>
@@ -31,10 +32,12 @@
     <p>Indirizzo: <span class="todo">[DA COMPLETARE]</span></p>
     <p>Email per la privacy: <span class="todo">[DA COMPLETARE]</span></p>
     <p>Partita IVA o codice fiscale: <span class="todo">[DA COMPLETARE]</span></p>
+    <p>CIN dell’alloggio: IT017143C28YHITI76</p>
+    <p>CIR dell’alloggio: 017143-LNI-00022</p>
     <p>Il sito presenta l’alloggio Attico Frontelago a Pisogne, sul Lago d’Iseo. Sul sito è pubblicato il numero WhatsApp +39 347 971 7644.</p>
 
     <h2>Quali dati raccoglie il sito</h2>
-    <p>Il sito non ha area riservata, account o pagamenti online. I dati personali arrivano solo se usi il modulo contatti in fondo alla home.</p>
+    <p>Il sito non ha area riservata, account o pagamenti online. I dati personali del modulo arrivano solo se lo invii. Google Analytics parte solo dopo il consenso.</p>
     <p>Il modulo chiede:</p>
     <ul>
       <li>nome, obbligatorio</li>
@@ -47,8 +50,8 @@
 
     <h2>A cosa servono i dati del modulo</h2>
     <p>I dati del modulo servono a leggere la richiesta e a rispondere. Non vengono usati per una newsletter: il sito non ne ha una.</p>
-    <p>Base giuridica: <span class="todo">[DA COMPLETARE]</span></p>
-    <p>Tempi di conservazione: <span class="todo">[DA COMPLETARE]</span></p>
+    <p>Base giuridica proposta: esecuzione di misure precontrattuali richieste dall’interessato e risposta alla domanda inviata (art. 6.1.b GDPR). <span class="todo">[DA VERIFICARE]</span></p>
+    <p>Tempi di conservazione proposti: 24 mesi dall’ultimo contatto, salvo obblighi di legge più lunghi. <span class="todo">[DA VERIFICARE]</span></p>
 
     <h2>Come viene inviata la richiesta</h2>
     <p>Il modulo invia i dati a <code>/api/contact</code> sul server del sito. La funzione prepara un’email e la spedisce con Resend, servizio di invio email di Resend, Inc.</p>
@@ -58,7 +61,7 @@
     <h2>Altri servizi esterni</h2>
     <p>Il sito usa questi servizi esterni:</p>
     <ul>
-      <li>Google Analytics 4, identificativo G-F4CVY4TERN, per statistiche di visita. Lo script è caricato da Google Tag Manager.</li>
+      <li>Google Analytics 4, identificativo G-F4CVY4TERN, per statistiche di visita. Lo script parte solo dopo Accetta sul banner cookie.</li>
       <li>Vercel, che ospita il sito e la funzione <code>/api/contact</code> usata dal modulo.</li>
       <li>WhatsApp, solo se apri il link wa.me. Da quel momento valgono le regole di WhatsApp.</li>
       <li>Google Business Profile, solo se apri il link verso la scheda Google.</li>
@@ -67,19 +70,21 @@
 
     <h2>Destinatari</h2>
     <p>I dati del modulo sono letti da chi gestisce la casella atticofrontelago@gmail.com e dai fornitori tecnici necessari all’invio e all’hosting. Non vengono venduti.</p>
-    <p>Eventuali trasferimenti fuori dallo Spazio economico europeo: <span class="todo">[DA COMPLETARE]</span></p>
+    <p>Trasferimenti proposti: Resend, Google e Vercel possono trattare dati anche fuori dallo Spazio economico europeo, con Clausole contrattuali tipo o altro strumento previsto dal GDPR. <span class="todo">[DA VERIFICARE]</span></p>
 
     <h2>Diritti</h2>
-    <p>Puoi chiedere accesso, rettifica, cancellazione, limitazione, opposizione e portabilità, nei casi previsti dal Regolamento (UE) 2016/679. Puoi anche proporre reclamo al Garante per la protezione dei dati personali.</p>
+    <p>Puoi chiedere accesso, rettifica, cancellazione, limitazione, opposizione e portabilità, nei casi previsti dal Regolamento (UE) 2016/679. Puoi anche proporre reclamo al Garante per la protezione dei dati personali. Per Analytics puoi revocare il consenso da Preferenze cookie nel footer.</p>
     <p>Per esercitare i diritti scrivi a: <span class="todo">[DA COMPLETARE]</span></p>
 
-    <p class="legal-note">Questa informativa descrive il funzionamento attuale del sito. I campi <span class="todo">[DA COMPLETARE]</span> vanno compilati prima della pubblicazione definitiva.</p>
+    <p class="legal-note">Questa informativa descrive il funzionamento attuale del sito. I campi <span class="todo">[DA COMPLETARE]</span> e <span class="todo">[DA VERIFICARE]</span> vanno chiusi prima della pubblicazione definitiva.</p>
   </main>
 
   <footer class="legal-footer">
     <a href="/">Home</a>
     <a href="/privacy" aria-current="page">Privacy</a>
     <a href="/cookies">Cookie</a>
+    <button type="button" data-cookie-preferences>Preferenze cookie</button>
   </footer>
+  <script src="js/cookie-consent.js"></script>
 </body>
 </html>

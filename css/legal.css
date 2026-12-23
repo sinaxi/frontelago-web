@@ -176,8 +176,10 @@ a:focus-visible {
   font-size: 0.92rem;
 }
 
-.legal-footer a {
+.legal-footer a,
+.legal-footer button {
   text-decoration: none;
+  color: inherit;
 }
 
 .todo {
