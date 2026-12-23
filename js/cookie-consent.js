@@ -37,6 +37,8 @@
       var name = entry.split("=")[0].trim();
       if (name === "_ga" || name.indexOf("_ga_") === 0 || name === "_gid") {
         document.cookie = name + "=; Max-Age=0; path=/";
+        var host = location.hostname.replace(/^www\./, "");
+        document.cookie = name + "=; Max-Age=0; path=/; domain=." + host;
       }
     });
   }
