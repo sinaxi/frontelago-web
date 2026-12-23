@@ -53,6 +53,8 @@ body:has(.float-dock) .cookie-banner {
 .cookie-banner__btn {
   appearance: none;
   min-height: 2.85rem;
+  padding: 0 1rem;
+  text-align: center;
   border-radius: 999px;
   border: 1.5px solid #1a1815;
   background: #1a1815;
